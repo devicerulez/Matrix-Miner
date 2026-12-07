@@ -1,4 +1,4 @@
-# Matrix Miner (English and Italian Version)
+# Matrix Miner (Versione italiana ed inglese)
 
 Firmware per **LilyGO T-Display S3** (versione senza touch), derivato da
 [Gheop/NerdMiner_v2](https://github.com/Gheop/NerdMiner_v2), a sua volta fork di
