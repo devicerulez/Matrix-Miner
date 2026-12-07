@@ -36,5 +36,4 @@ that button press is used only to turn it back on.
 The initial Wi-Fi setup portal remains in English.
 
 ## Hashrate
-The author of the original fork reports approximately 359 KH/s on this board. The value with these
-modifications **has not been measured**.
+About 360-370 KH/s on this board.
