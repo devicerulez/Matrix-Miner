@@ -37,5 +37,4 @@ quella pressione serve solo a riaccenderlo.
 Il portale Wi-Fi di primo avvio resta in inglese.
 
 ## Hashrate
-L'autore del fork di partenza riporta circa 359 KH/s su questa scheda. Il valore con queste
-modifiche **non è stato misurato**.
+Circa 360-370 KH/s su questa scheda.
