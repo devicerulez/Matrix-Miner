@@ -1,0 +1,29 @@
+name: Build firmware
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --upgrade platformio
+      - run: pio run -e NerdminerV2
+      - name: Rename the firmware files (Matrix_Miner_<version>_*.bin)
+        run: |
+          # version number taken from src/version.h: "V2.2.1" -> 221
+          V=$(grep -oP 'CURRENT_VERSION\s+"V\K[0-9.]+' src/version.h | tr -d '.')
+          test -n "$V"
+          mkdir -p release
+          cp "$(find firmware -name 'NerdminerV2_factory.bin' | head -n 1)"  "release/Matrix_Miner_${V}_factory.bin"
+          cp "$(find firmware -name 'NerdminerV2_firmware.bin' | head -n 1)" "release/Matrix_Miner_${V}_firmware.bin"
+          ls -l release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tdisplay-s3-firmware
+          path: release/Matrix_Miner_*.bin
+          if-no-files-found: error
