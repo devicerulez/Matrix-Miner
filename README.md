@@ -38,3 +38,7 @@ Il portale Wi-Fi di primo avvio resta in inglese.
 
 ## Hashrate
 Circa 360-370 KH/s su questa scheda.
+
+## Screenshot
+<p align="center"><img src="images/Matrix_Miner_1M.PNG" alt="Matrix Miner Main" width="480"></p>
+<p align="center"><img src="images/Matrix_Miner_2C.PNG" alt="Matrix Miner Clock" width="480"></p>
