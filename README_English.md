@@ -38,6 +38,6 @@ The initial Wi-Fi setup portal remains in English.
 ## Hashrate
 About 360-370 KH/s on this board.
 
-## Screenshot
+## Screenshots
 <p align="center"><img src="images/Matrix_Miner_1M.PNG" alt="Matrix Miner Main" width="480"></p>
 <p align="center"><img src="images/Matrix_Miner_2C.PNG" alt="Matrix Miner Clock" width="480"></p>
