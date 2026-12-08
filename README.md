@@ -5,8 +5,8 @@ Firmware per **LilyGO T-Display S3** (versione senza touch), derivato da
 [NerdMiner v2](https://github.com/BitMaker-hub/NerdMiner_v2) (licenza MIT, vedi `LICENSE`).
 Documentazione originale: `README.upstream.md`.
 
-- Prima installazione: `NerdminerV2_factory.bin` all'indirizzo `0x0`.
-- Aggiornamenti: `NerdminerV2_firmware.bin` all'indirizzo `0x10000`.
+- Prima installazione: `Matrix_Miner_221_factory.bin` all'indirizzo `0x0`.
+- Aggiornamenti: `Matrix_Miner_221_firmware.bin` all'indirizzo `0x10000`.
 
 Se la scheda non viene rilevata: tieni premuto BOOT, premi e rilascia Reset, poi rilascia BOOT.
 
@@ -26,7 +26,7 @@ V2.2.1. Compare all'avvio, sulla schermata Miner (in basso a destra, sulla riga 
 
 ## Schermate
 Nella schermata Miner il contatore BLOCKS è in un riquadro accanto all'hashrate: a 0 è verde scuro, quando trovi un blocco diventa oro e lampeggia. Due schermate di solo testo, in stile matrix: Miner (con hashrate, statistiche e indirizzo IP della pagina web) e Clock (ora, data, prezzo del Bitcoin, altezza del blocco).
-Prezzo, altezza del blocco e dati di rete vengono scaricati in un processo separato, quindi il cambio
+Prezzo e altezza del blocco vengono scaricati in un processo separato, quindi il cambio
 schermata non aspetta la rete.
 
 ## Pagina web
